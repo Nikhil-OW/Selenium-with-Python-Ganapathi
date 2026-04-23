@@ -1,0 +1,1 @@
+[32mINFO    [0m test_01_clicking_emp_to_add_employee[chrome]:test_AddEmployeePage.py:28 Go to Employee for Adding new Employee

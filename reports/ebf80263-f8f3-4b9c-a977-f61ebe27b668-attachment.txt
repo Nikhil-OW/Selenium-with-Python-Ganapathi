@@ -1,0 +1,2 @@
+[32mINFO    [0m test_01_login[chrome-balaveeraganapathi.pichika2@optimworks.com-Abcd@123]:test_DeleteEmployee.py:30 Login test started
+[32mINFO    [0m test_01_login[chrome-balaveeraganapathi.pichika2@optimworks.com-Abcd@123]:test_DeleteEmployee.py:34 Login test completed

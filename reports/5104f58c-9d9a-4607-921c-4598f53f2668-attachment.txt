@@ -1,0 +1,2 @@
+[32mINFO    [0m test_01_login[chrome-balaveeraganapathi.pichika2@optimworks.com-Abcd@123]:test_LoginPage.py:23 Login test started
+[32mINFO    [0m test_01_login[chrome-balaveeraganapathi.pichika2@optimworks.com-Abcd@123]:test_LoginPage.py:27 Login test completed

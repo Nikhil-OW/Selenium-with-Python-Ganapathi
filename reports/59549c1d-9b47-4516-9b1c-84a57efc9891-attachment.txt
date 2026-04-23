@@ -1,0 +1,2 @@
+test_03_clicking_leave_management_apply_leave[chrome-autotestarrive@gmail.com-qwerty12345] - INFO - Login with newly created employee credencials
+test_03_clicking_leave_management_apply_leave[chrome-autotestarrive@gmail.com-qwerty12345] - INFO - Went to the leave_management page for applying leave

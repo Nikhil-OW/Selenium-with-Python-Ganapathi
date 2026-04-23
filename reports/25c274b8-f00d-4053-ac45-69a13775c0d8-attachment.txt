@@ -1,0 +1,1 @@
+test_01_clicking_emp_to_add_employee[chrome] - INFO - Go to Employee for Adding new Employee

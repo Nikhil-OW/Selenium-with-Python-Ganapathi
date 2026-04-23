@@ -1,0 +1,1 @@
+test_05_approve_or_reject_leave[chrome-UE6360-autotestsuffer@gmail.com] - INFO - Login with Admin credentials for approving or rejecting leave

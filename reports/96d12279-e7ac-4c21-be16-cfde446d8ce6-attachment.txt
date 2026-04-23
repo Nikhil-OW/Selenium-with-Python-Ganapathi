@@ -1,0 +1,2 @@
+[32mINFO    [0m test_03_clicking_leave_management_apply_leave[chrome-testword@gmail.com-qwerty12345]:test_DeleteEmployee.py:61 Login with newly created employee credencials
+[32mINFO    [0m test_03_clicking_leave_management_apply_leave[chrome-testword@gmail.com-qwerty12345]:test_DeleteEmployee.py:64 Went to the leave_management page for applying leave

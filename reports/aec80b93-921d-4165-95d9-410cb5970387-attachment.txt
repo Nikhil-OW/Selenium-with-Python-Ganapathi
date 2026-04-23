@@ -1,0 +1,1 @@
+test_05_approve_or_reject_leave[chrome-XJ452-testword@gmail.com] - INFO - Login with Admin credentials for approving or rejecting leave

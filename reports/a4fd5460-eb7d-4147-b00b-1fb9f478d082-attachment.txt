@@ -1,0 +1,1 @@
+[32mINFO    [0m test_02_dashboard[chrome]:test_LoginPage.py:34 After Login Page move to dashboard and checking whether login is successful or not

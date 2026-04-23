@@ -1,0 +1,2 @@
+test_01_login[chrome-data_row0] - INFO - Login test started
+test_01_login[chrome-data_row0] - INFO - Login test completed

@@ -1,0 +1,2 @@
+[32mINFO    [0m test_01_login[chrome-data_row0]:test_DeleteEmployee.py:28 Login test started
+[32mINFO    [0m test_01_login[chrome-data_row0]:test_DeleteEmployee.py:31 Login test completed

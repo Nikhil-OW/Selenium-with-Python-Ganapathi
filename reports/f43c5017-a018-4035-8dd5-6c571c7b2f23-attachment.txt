@@ -1,0 +1,1 @@
+[32mINFO    [0m test_06_delete_employee[chrome-autotestsuffer@gmail.com-qwerty12345]:test_DeleteEmployee.py:126 Login with Admin credentials for approving or rejecting leave

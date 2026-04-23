@@ -1,0 +1,1 @@
+[32mINFO    [0m test_05_approve_or_reject_leave[chrome-XJ452-testword@gmail.com]:test_DeleteEmployee.py:92 Login with Admin credentials for approving or rejecting leave
